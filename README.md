@@ -1,0 +1,5 @@
+# Gotham.exe
+
+Free, non-commercial fan parody. Play: https://yoursel71.github.io/gotham-exe/
+
+Unofficial. Not affiliated with or endorsed by GothamChess, Magnus Carlsen, chess.com or Undertale/Deltarune. Inspired by a video by @rice.the.shoplifter.
