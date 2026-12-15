@@ -1,4 +1,4 @@
-# Chess 2
+# GothamTale
 
 Free, non-commercial fan parody (formerly Gotham.exe). Play: https://yoursel71.github.io/gotham-exe/
 
